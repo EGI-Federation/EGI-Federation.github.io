@@ -87,12 +87,12 @@ tasks.&lt;/p>
 &lt;p>&lt;strong>Note: Currently the roles are managed within GGUS; we are planning to move
 the roles management to EGI Check-in.&lt;/strong>&lt;/p>
 &lt;p>If users require a role with greater privileges than the default role, they
-should create a service request ticket for the TPM group, who will forward the
-ticket to the appropriate second-level group. Users who have advanced
-privileges already can submit their service requests regarding the helpdesk
-portal directly to &amp;ldquo;Second Level › Services › EGI Services and Service
-Components › Helpdesk (GGUS)&amp;rdquo; (start typing &amp;ldquo;ggus&amp;rdquo; in the group field for quick
-access).&lt;/p>
+should create a service request ticket for the &amp;ldquo;First Level Support (TPM)&amp;rdquo;
+group, who will forward the ticket to the appropriate second-level group.
+Users who have advanced privileges already can submit their service requests
+regarding the helpdesk portal directly to &amp;ldquo;Second Level › Services › EGI
+Services and Service Components › Helpdesk (GGUS)&amp;rdquo; (start typing &amp;ldquo;ggus&amp;rdquo; in
+the group field for quick access).&lt;/p>
 &lt;h3 id="how-to-check-your-roles">How to check your roles&lt;/h3>
 &lt;p>You can check your assigned role by following these steps &lt;strong>(not available for
 users with the default role)&lt;/strong>:&lt;/p>
@@ -111,7 +111,7 @@ users with the default role)&lt;/strong>:&lt;/p>
 &lt;ul>
 &lt;li>Basic ticket submission interface (only group and site fields are
 available).&lt;/li>
-&lt;li>Ticket submission only to TPM and NGIs.&lt;/li>
+&lt;li>Ticket submission only to First Level Support and NGIs.&lt;/li>
 &lt;li>Visibility of only your own tickets.&lt;/li>
 &lt;/ul>
 &lt;/li>
@@ -125,7 +125,8 @@ rights.&lt;/li>
 &lt;ul>
 &lt;li>Enhanced ticket submission interface (category, ticket area, priority,
 affected vo, notified groups).&lt;/li>
-&lt;li>Ticket submission to TPM, NGIs, Second Level and Other Infrastructures.&lt;/li>
+&lt;li>Ticket submission to First Level Support, NGIs, Second Level and Other
+Infrastructures.&lt;/li>
 &lt;li>Read-only access to all tickets.&lt;/li>
 &lt;li>(in development) Limited access to personal information such as names and
 email addresses.&lt;/li>
@@ -173,11 +174,13 @@ on behalf of a VO.&lt;/li>
 &lt;li>Use Case: Users representing teams and submitting team-related tickets.&lt;/li>
 &lt;/ul>
 &lt;/li>
-&lt;li>&lt;strong>TPM (&lt;a href="https://confluence.egi.eu/x/F4a_Bw">Ticket Process Manager&lt;/a>)&lt;/strong>
+&lt;li>&lt;strong>First Level Support
+(Former &lt;a href="https://confluence.egi.eu/x/F4a_Bw">Ticket Process Manager&lt;/a>)&lt;/strong>
 &lt;ul>
 &lt;li>Permissions:
 &lt;ul>
-&lt;li>Additional section in the Overview showing tickets submitted to the TPM.&lt;/li>
+&lt;li>Additional section in the Overview showing tickets submitted to the
+First Level Support.&lt;/li>
 &lt;/ul>
 &lt;/li>
 &lt;li>Use Case: Users who are involved in the First Level Support activity.&lt;/li>
@@ -221,7 +224,7 @@ hours.&lt;/li>
 helpdesk, please submit a ticket to the group &amp;ldquo;Second Level › Services › EGI
 Services and Service Components › Helpdesk (GGUS)&amp;rdquo; (start typing &amp;ldquo;ggus&amp;rdquo; in the
 group field for quick access), or, if this group is not available to you,
-submit a ticket to the TPM.&lt;/p></description></item><item><title>Internal: Helpdesk features</title><link>/internal/helpdesk/features/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/internal/helpdesk/features/</guid><description>
+submit a ticket to the First Level Support.&lt;/p></description></item><item><title>Internal: Helpdesk features</title><link>/internal/helpdesk/features/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/internal/helpdesk/features/</guid><description>
 &lt;p>The pages of this section detail multiple features of the &lt;a href="../">EGI Helpdesk&lt;/a>.&lt;/p></description></item><item><title>Internal: User guide</title><link>/internal/helpdesk/user-guide/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/internal/helpdesk/user-guide/</guid><description>
 &lt;h2 id="introduction">Introduction&lt;/h2>
 &lt;p>GGUS is the Helpdesk service of the EGI Infrastructure. Incident and Service
